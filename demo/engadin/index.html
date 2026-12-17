@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#1f3a5f">
+  <title>Drei Tage im Engadin – Bergwege</title>
+  <link rel="icon" href="../icon-berg.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../icon-berg.png">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, system-ui, sans-serif; font-size: 1.0625rem; line-height: 1.6; color: #1d1d1f; background: #fff; }
+    .top { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; gap: 0.6rem; padding: calc(env(safe-area-inset-top) + 0.6rem) 1rem 0.6rem; background: #1f3a5f; color: #fff; font-weight: 700; letter-spacing: -0.01em; }
+    .top img { width: 1.6rem; height: 1.6rem; }
+    .hero { position: relative; height: 15rem; overflow: hidden; background: linear-gradient(#7fb2e5, #cfe4f7 70%); }
+    .hero .sun { position: absolute; top: 2.2rem; right: 3rem; width: 3.2rem; height: 3.2rem; border-radius: 50%; background: #ffe08a; box-shadow: 0 0 2.5rem #ffe9a8; }
+    .hero .m1, .hero .m2, .hero .m3 { position: absolute; bottom: 0; }
+    .hero .m1 { left: -10%; width: 70%; height: 11rem; background: #4b6a88; clip-path: polygon(0 100%, 45% 8%, 100% 100%); }
+    .hero .m2 { right: -12%; width: 75%; height: 13rem; background: #36506b; clip-path: polygon(0 100%, 55% 0, 100% 100%); }
+    .hero .m2::after { content: ""; position: absolute; inset: 0; background: #f4f8fc; clip-path: polygon(46% 14%, 55% 0, 64% 14%, 58% 18%, 52% 13%); }
+    .hero .m3 { left: 0; right: 0; height: 4rem; background: #3f7d4e; clip-path: polygon(0 40%, 30% 10%, 60% 45%, 100% 15%, 100% 100%, 0 100%); }
+    .hero .lake { position: absolute; bottom: 0; left: 0; right: 0; height: 1.6rem; background: #3a8fc4; }
+    article { max-width: 40rem; margin: 0 auto; padding: 1.5rem 1.25rem 6rem; }
+    .kicker { color: #1f3a5f; font-weight: 600; font-size: 0.875rem; text-transform: uppercase; letter-spacing: 0.06em; }
+    h1 { font-size: 2rem; line-height: 1.15; letter-spacing: -0.03em; margin: 0.4rem 0 0.6rem; }
+    .meta { color: #6e6e73; font-size: 0.9375rem; margin-bottom: 1.25rem; }
+    h2 { font-size: 1.3rem; letter-spacing: -0.02em; margin: 1.75rem 0 0.5rem; }
+    p { margin-bottom: 1rem; }
+    .tip { background: #eef4fb; border-radius: 1rem; padding: 1rem 1.1rem; margin: 1.5rem 0; }
+    a { color: #1f6fd1; }
+  </style>
+</head>
+<body>
+  <div class="top"><img src="../icon-berg.svg" alt="">Bergwege</div>
+  <div class="hero" aria-hidden="true"><div class="sun"></div><div class="m1"></div><div class="m2"></div><div class="m3"></div><div class="lake"></div></div>
+  <article>
+    <p class="kicker">Wandern</p>
+    <h1>Drei Tage im Engadin</h1>
+    <p class="meta">Von Maloja nach Pontresina · 42 km · 3 Etappen</p>
+    <p>Klare Seen, Lärchenwälder und Gipfel über dreitausend Meter: Das Oberengadin ist im Herbst am schönsten. Unsere Route führt in drei gemütlichen Etappen von Maloja dem Seenplateau entlang bis nach Pontresina.</p>
+    <h2>Tag 1: Maloja bis Sils</h2>
+    <p>Vom Malojapass geht es auf dem Uferweg des Silsersees nach Isola und weiter nach Sils Maria. Der Weg ist flach, perfekt zum Ankommen. Wer mag, macht den Abstecher zum Wasserfall von Isola.</p>
+    <h2>Tag 2: Über das Fextal</h2>
+    <p>Die zweite Etappe steigt ins stille Fextal auf. Hier fahren keine Autos, nur Kühe kreuzen den Weg. Am Abend wartet in Silvaplana ein warmes Nachtessen.</p>
+    <div class="tip"><strong>Tipp:</strong> Die Bergbahnen fahren im Oktober bis zum dritten Wochenende. Wer früh startet, hat die Seen noch spiegelglatt für sich.</div>
+    <h2>Tag 3: Nach Pontresina</h2>
+    <p>Über St. Moritz und den Stazerwald erreichen wir Pontresina. Zum Abschluss lohnt sich der kurze Weg ins Val Roseg mit Blick auf den Gletscher.</p>
+    <p>Weiterlesen: <a href="../magronen/">Älplermagronen wie auf der Alp</a></p>
+  </article>
+</body>
+</html>
